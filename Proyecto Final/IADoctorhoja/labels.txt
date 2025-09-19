@@ -1,0 +1,3 @@
+0 Planta_sana
+1 Planta_en_riesgo
+2 Planta_muerta
